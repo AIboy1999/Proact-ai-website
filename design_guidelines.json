@@ -1,0 +1,141 @@
+{
+  "identity": {
+    "name": "ProAct AI",
+    "mission": "Retail Vision Intelligence",
+    "tone": "Enterprise, Precise, Invisible Tech, Trustworthy",
+    "archetype": "Swiss & High-Contrast (Archetype 4)",
+    "theme_mode": "light"
+  },
+  "typography": {
+    "headings": {
+      "family": "Manrope, sans-serif",
+      "weights": ["600", "800"],
+      "tracking": "tight",
+      "usage": "Use for all section titles and hero text. Do NOT use Inter for headings."
+    },
+    "body": {
+      "family": "Inter, sans-serif",
+      "weights": ["400", "500"],
+      "leading": "relaxed",
+      "usage": "Use for paragraphs and UI text."
+    },
+    "mono": {
+      "family": "JetBrains Mono, monospace",
+      "usage": "Use for data points, KPIs, and technical specs."
+    }
+  },
+  "colors": {
+    "palette": {
+      "background": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "surface_highlight": "#F1F5F9",
+      "foreground": "#0F172A",
+      "primary": "#4F46E5",
+      "primary_foreground": "#FFFFFF",
+      "secondary": "#F1F5F9",
+      "secondary_foreground": "#0F172A",
+      "accent": "#F97316",
+      "accent_foreground": "#FFFFFF",
+      "border": "#E2E8F0",
+      "muted": "#64748B"
+    },
+    "data_visualization": {
+      "chart_1": "#3B82F6",
+      "chart_2": "#10B981",
+      "chart_3": "#F59E0B",
+      "chart_4": "#EF4444",
+      "chart_5": "#8B5CF6"
+    },
+    "gradients": {
+      "hero_glow": "radial-gradient(circle at 50% 50%, rgba(79, 70, 229, 0.15) 0%, transparent 50%)",
+      "subtle_mesh": "radial-gradient(at 40% 20%, rgba(249, 115, 22, 0.05) 0px, transparent 50%), radial-gradient(at 80% 0%, rgba(79, 70, 229, 0.05) 0px, transparent 50%)"
+    },
+    "forbidden": [
+      "purple/cyan gradients",
+      "teal green (#1B93A4)",
+      "neon backgrounds"
+    ]
+  },
+  "layout": {
+    "spacing_scale": "Generous (2x standard). Use p-8, p-12, p-24 for sections.",
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "grid_system": "Bento Grid (Tetris Mode for Hero, High Density for Features)",
+    "border_radius": {
+      "outer": "rounded-xl",
+      "inner": "rounded-lg",
+      "buttons": "rounded-full"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-white hover:bg-primary/90 rounded-full px-8 py-6 text-lg font-semibold shadow-lg hover:shadow-xl transition-all",
+      "secondary": "bg-white text-foreground border border-input hover:bg-accent hover:text-white rounded-full px-6 py-6 text-lg font-medium transition-all",
+      "ghost": "hover:bg-secondary hover:text-foreground rounded-full px-4 py-2"
+    },
+    "cards": {
+      "style": "bg-white border border-border/60 shadow-sm hover:shadow-md transition-all duration-300",
+      "hover_effect": "hover:-translate-y-1 hover:border-primary/20"
+    },
+    "visual_enhancers": {
+      "glass": "bg-white/80 backdrop-blur-md border border-white/20 shadow-sm",
+      "noise": "opacity-20 mix-blend-overlay pointer-events-none absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')]",
+      "grid_lines": "bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px]"
+    }
+  },
+  "assets": {
+    "images": {
+      "hero_bg": "https://images.unsplash.com/photo-1759496434659-156333b25142?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "cctv_abstract": "https://images.unsplash.com/photo-1654709658391-15249349741d?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "heatmap_context": "https://images.unsplash.com/photo-1768896624531-20197acb3086?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "store_manager": "https://images.unsplash.com/photo-1697545805858-556ce0a508cc?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "logo_placeholder": "https://placehold.co/200x80?text=Partner+Logo&font=roboto"
+    },
+    "icons": "Lucide React (already installed)"
+  },
+  "motion": {
+    "library": "framer-motion",
+    "scroll": "lenis (smooth scrolling)",
+    "entrance": {
+      "initial": { "opacity": 0, "y": 20 },
+      "animate": { "opacity": 1, "y": 0 },
+      "transition": { "duration": 0.5, "ease": "easeOut" }
+    },
+    "hover": {
+      "scale": 1.02,
+      "transition": { "duration": 0.2 }
+    }
+  },
+  "sections": {
+    "hero": {
+      "type": "Split Screen or Center Focus",
+      "elements": ["H1 Headline", "Subheadline", "Primary CTA (Book Demo)", "Secondary CTA (View Case Studies)", "Trust Strip (Logos)"]
+    },
+    "features": {
+      "type": "Bento Grid",
+      "items": ["Footfall Analytics", "Heatmaps", "Queue Management", "Staff Optimization", "Real-time Alerts"]
+    },
+    "stats": {
+      "type": "Animated Counters",
+      "data": [
+        { "label": "Stores Monitored", "value": 500, "suffix": "+" },
+        { "label": "Cameras Connected", "value": 12000, "suffix": "+" },
+        { "label": "Cities Active", "value": 45, "suffix": "" }
+      ]
+    },
+    "testimonials": {
+      "type": "Carousel",
+      "style": "Minimalist cards with large quote typography"
+    }
+  },
+  "universal_guidelines": [
+    "Do NOT use purple/cyan gradients. Stick to the White/Indigo/Orange palette.",
+    "Use 'Manrope' for all headings. Use 'Inter' for body text.",
+    "Ensure all interactive elements have 'data-testid' attributes.",
+    "Use 'sonner' for toasts.",
+    "Implement 'lenis' for smooth scrolling.",
+    "Use 'framer-motion' for all animations.",
+    "Maintain a 'Clean/Minimalist' aesthetic suitable for Enterprise B2B.",
+    "Use the 'Bento Grid' layout for feature sections.",
+    "Ensure high contrast for text readability (APCA standards)."
+  ]
+}
