@@ -1,7 +1,6 @@
-import { useRef, useEffect } from 'react';
+import { useRef, useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, useInView } from 'framer-motion';
-import CountUp from 'react-countup';
 import { 
   Play,
   ChevronRight,
@@ -26,15 +25,33 @@ import {
 const AnimatedStat = ({ value, suffix = '', label }) => {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "-100px" });
+  const [count, setCount] = useState(0);
+  
+  useEffect(() => {
+    if (isInView) {
+      let start = 0;
+      const end = value;
+      const duration = 2000;
+      const increment = end / (duration / 16);
+      
+      const timer = setInterval(() => {
+        start += increment;
+        if (start >= end) {
+          setCount(end);
+          clearInterval(timer);
+        } else {
+          setCount(Math.floor(start));
+        }
+      }, 16);
+      
+      return () => clearInterval(timer);
+    }
+  }, [isInView, value]);
   
   return (
     <div ref={ref} className="text-center" data-testid={`stat-${label.toLowerCase().replace(/\s+/g, '-')}`}>
       <div className="text-4xl md:text-5xl font-bold font-heading text-foreground mb-2">
-        {isInView ? (
-          <CountUp end={value} duration={2.5} separator="," />
-        ) : (
-          "0"
-        )}
+        <span>{count.toLocaleString()}</span>
         <span className="text-primary">{suffix}</span>
       </div>
       <p className="text-sm text-muted-foreground font-medium uppercase tracking-wider">{label}</p>
