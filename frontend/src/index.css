@@ -62,7 +62,7 @@
         @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
     }
     .text-gradient {
-        @apply bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent;
+        @apply bg-gradient-to-r from-cyan-400 via-purple-500 to-pink-500 bg-clip-text text-transparent;
     }
     .btn-primary {
         @apply bg-primary text-primary-foreground hover:bg-primary/90 rounded-full px-8 py-4 text-base font-semibold shadow-lg hover:shadow-xl transition-all duration-300;
