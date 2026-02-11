@@ -7,52 +7,11 @@ const Logo = ({ size = 'default' }) => {
   const isLarge = size === 'large';
   
   return (
-    <div className={`flex items-center ${isLarge ? 'gap-3' : 'gap-2'} select-none`}>
-      {/* Gradient oval with P/play icon */}
-      <div 
-        className={`${isLarge ? 'w-12 h-14' : 'w-9 h-11'} rounded-[50%] flex items-center justify-center`}
-        style={{
-          background: 'linear-gradient(180deg, #00D4FF 0%, #7B68EE 50%, #FF1493 100%)'
-        }}
-      >
-        <svg 
-          viewBox="0 0 24 28" 
-          fill="none"
-          className={`${isLarge ? 'w-6 h-7' : 'w-5 h-6'}`}
-        >
-          {/* P shape with play button style */}
-          <path 
-            d="M6 4v20M6 4h6c3.5 0 6 2.5 6 6s-2.5 6-6 6H6" 
-            stroke="white"
-            strokeWidth="3.5"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            fill="none"
-          />
-        </svg>
-      </div>
-      
-      {/* Text with gradient */}
-      <div className="flex items-baseline">
-        <span 
-          className={`${isLarge ? 'text-2xl' : 'text-xl'} font-bold font-heading tracking-tight`}
-          style={{
-            background: 'linear-gradient(90deg, #00D4FF 0%, #7B68EE 35%, #AA55DD 65%, #FF1493 100%)',
-            WebkitBackgroundClip: 'text',
-            WebkitTextFillColor: 'transparent',
-            backgroundClip: 'text'
-          }}
-        >
-          proacta
-        </span>
-        <span 
-          className={`${isLarge ? 'text-2xl' : 'text-xl'} font-bold font-heading tracking-tight`}
-          style={{ color: '#FF1493' }}
-        >
-          i
-        </span>
-      </div>
-    </div>
+    <img 
+      src="https://customer-assets.emergentagent.com/job_better-site-13/artifacts/61kz2gxc_Untitled%20design%20%285%29.png" 
+      alt="ProAct AI" 
+      className={`${isLarge ? 'h-12' : 'h-10'} w-auto object-contain`}
+    />
   );
 };
 
