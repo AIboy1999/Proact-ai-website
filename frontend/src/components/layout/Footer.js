@@ -6,9 +6,9 @@ const Logo = ({ size = 'default' }) => {
   
   return (
     <img 
-      src="https://customer-assets.emergentagent.com/job_better-site-13/artifacts/61kz2gxc_Untitled%20design%20%285%29.png" 
+      src="https://customer-assets.emergentagent.com/job_better-site-13/artifacts/yrzg18jb_WhatsApp_Image_2026-02-10_at_18.35.57__1_-removebg-preview.png" 
       alt="ProAct AI" 
-      className={`${isLarge ? 'h-12' : 'h-10'} w-auto object-contain`}
+      className={`${isLarge ? 'h-14' : 'h-11'} w-auto object-contain`}
     />
   );
 };
