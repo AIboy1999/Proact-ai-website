@@ -50,7 +50,7 @@ const Logo = ({ size = 'default' }) => {
 const navItems = [
   { path: '/solutions', label: 'Solutions' },
   { path: '/how-it-works', label: 'How It Works' },
-  { path: '/case-studies', label: 'Case Studies' },
+  { path: '/case-studies', label: 'Client Outcomes' },
   { path: '/partners', label: 'Partners' },
   { path: '/about', label: 'About' },
 ];
