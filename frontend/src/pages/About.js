@@ -29,7 +29,7 @@ const About = () => {
         "20+ yrs of building & scaling tech products",
         "Led B2B sales at HT, Thirdwatch AI (acq. by Razorpay), Octro"
       ],
-      imageUrl: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=400&h=400"
+      imageUrl: "https://customer-assets.emergentagent.com/job_better-site-13/artifacts/q007yd20_adarsh%20pic.png"
     },
     {
       name: "Piyush Shandilya",
@@ -38,7 +38,7 @@ const About = () => {
       bio: [
         "16+ yrs of tech leadership at HDFC ERGO, Octro, Yatra"
       ],
-      imageUrl: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=400&h=400"
+      imageUrl: "https://customer-assets.emergentagent.com/job_better-site-13/artifacts/zgidzsx6_piyush%20pic.png"
     },
     {
       name: "Tushar Gupta",
@@ -48,7 +48,7 @@ const About = () => {
         "Data Scientist at Octro",
         "10X Coder (Hardware + Software)"
       ],
-      imageUrl: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=400&h=400"
+      imageUrl: "https://customer-assets.emergentagent.com/job_better-site-13/artifacts/iv78lgg8_Tushar.png"
     }
   ];
 
