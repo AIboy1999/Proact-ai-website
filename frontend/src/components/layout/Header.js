@@ -3,13 +3,49 @@ import { Link, NavLink } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 
-const Logo = () => (
-  <img 
-    src="https://customer-assets.emergentagent.com/job_better-site-13/artifacts/srkax2ls_WhatsApp%20Image%202026-02-10%20at%2018.35.57.jpeg" 
-    alt="ProAct AI" 
-    className="h-9 w-auto object-contain"
-  />
-);
+const Logo = ({ size = 'default' }) => {
+  const isLarge = size === 'large';
+  
+  return (
+    <div className={`flex items-center ${isLarge ? 'gap-4' : 'gap-3'} select-none`}>
+      {/* Gradient oval with play/P icon */}
+      <div 
+        className={`${isLarge ? 'w-14 h-14' : 'w-10 h-10'} rounded-full flex items-center justify-center shadow-lg`}
+        style={{
+          background: 'linear-gradient(135deg, #00D4FF 0%, #7B68EE 50%, #FF1493 100%)'
+        }}
+      >
+        <svg 
+          viewBox="0 0 24 24" 
+          fill="none"
+          className={`${isLarge ? 'w-7 h-7' : 'w-5 h-5'}`}
+        >
+          {/* Play button / P shape */}
+          <path 
+            d="M8 5v14l11-7L8 5z" 
+            fill="white"
+            stroke="white"
+            strokeWidth="1"
+            strokeLinejoin="round"
+          />
+        </svg>
+      </div>
+      
+      {/* Text with gradient */}
+      <span 
+        className={`${isLarge ? 'text-3xl' : 'text-2xl'} font-extrabold font-heading tracking-tight`}
+        style={{
+          background: 'linear-gradient(90deg, #00D4FF 0%, #7B68EE 40%, #FF1493 100%)',
+          WebkitBackgroundClip: 'text',
+          WebkitTextFillColor: 'transparent',
+          backgroundClip: 'text'
+        }}
+      >
+        proactai
+      </span>
+    </div>
+  );
+};
 
 const navItems = [
   { path: '/solutions', label: 'Solutions' },
