@@ -117,6 +117,37 @@ const About = () => {
         </div>
       </section>
 
+      {/* Company Video */}
+      <section className="section-padding bg-white">
+        <div className="container-custom">
+          <AnimatedSection>
+            <div className="text-center max-w-3xl mx-auto mb-10">
+              <h2 className="text-3xl font-bold font-heading text-foreground mb-4">Our Story</h2>
+              <p className="text-muted-foreground text-lg">
+                Watch how we're transforming retail operations with Vision AI.
+              </p>
+            </div>
+          </AnimatedSection>
+          
+          <AnimatedSection delay={0.2}>
+            <div className="relative max-w-4xl mx-auto">
+              <div className="absolute -inset-4 bg-gradient-to-tr from-cyan-400/20 via-purple-500/10 to-pink-500/20 rounded-3xl blur-2xl opacity-50"></div>
+              <div className="relative aspect-video w-full rounded-2xl overflow-hidden shadow-2xl border border-border bg-foreground">
+                <iframe 
+                  className="absolute inset-0 w-full h-full"
+                  src="https://www.youtube.com/embed/omtUUQtm-pU?rel=0" 
+                  title="ProAct AI - Our Story"
+                  frameBorder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                  loading="lazy"
+                ></iframe>
+              </div>
+            </div>
+          </AnimatedSection>
+        </div>
+      </section>
+
       {/* Leadership Team */}
       <section className="section-padding bg-secondary/30">
         <div className="container-custom">
