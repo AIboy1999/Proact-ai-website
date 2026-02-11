@@ -4,24 +4,11 @@ import { Menu, X } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 
 const Logo = () => (
-  <div className="flex items-center space-x-2 select-none">
-    <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center">
-      <svg 
-        viewBox="0 0 24 24" 
-        fill="none" 
-        stroke="white" 
-        strokeWidth="3" 
-        strokeLinecap="round" 
-        strokeLinejoin="round" 
-        className="w-5 h-5"
-      >
-        <path d="M7 21V3h7a5 5 0 0 1 5 5v0a5 5 0 0 1-5 5H7" />
-      </svg>
-    </div>
-    <span className="text-xl font-bold font-heading tracking-tight text-foreground">
-      proact<span className="text-gradient">ai</span>
-    </span>
-  </div>
+  <img 
+    src="https://customer-assets.emergentagent.com/job_better-site-13/artifacts/srkax2ls_WhatsApp%20Image%202026-02-10%20at%2018.35.57.jpeg" 
+    alt="ProAct AI" 
+    className="h-9 w-auto object-contain"
+  />
 );
 
 const navItems = [
