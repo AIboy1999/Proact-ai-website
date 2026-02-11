@@ -301,6 +301,57 @@ const Home = () => {
         </div>
       </section>
 
+      {/* Dashboard Preview Section */}
+      <section data-testid="dashboard-section" className="section-padding bg-foreground text-white relative overflow-hidden">
+        <div className="absolute inset-0 bg-gradient-to-br from-primary/20 via-transparent to-accent/10"></div>
+        <div className="container-custom relative z-10">
+          <AnimatedSection>
+            <div className="text-center max-w-3xl mx-auto mb-12">
+              <h2 className="text-3xl lg:text-4xl font-bold font-heading mb-4">
+                See It In Action
+              </h2>
+              <p className="text-white/70 text-lg">
+                Uncover insights that were not possible before — driving critical decisions for your business.
+              </p>
+            </div>
+          </AnimatedSection>
+          
+          <AnimatedSection delay={0.2}>
+            <div className="relative">
+              <div className="absolute -inset-4 bg-gradient-to-tr from-cyan-400/30 via-purple-500/20 to-pink-500/30 rounded-3xl blur-2xl opacity-50"></div>
+              <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-white/10">
+                <img 
+                  src="https://customer-assets.emergentagent.com/job_better-site-13/artifacts/30tjmmjt_Dashboard.jpeg" 
+                  alt="ProAct AI Dashboard - Footfall Analytics, Gender Split, Visitor Patterns, Dwell Time"
+                  className="w-full h-auto"
+                />
+              </div>
+            </div>
+          </AnimatedSection>
+          
+          <AnimatedSection delay={0.3}>
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mt-12">
+              <div className="text-center">
+                <div className="text-2xl font-bold text-cyan-400 mb-1">Footfall</div>
+                <p className="text-white/60 text-sm">Weekly trends</p>
+              </div>
+              <div className="text-center">
+                <div className="text-2xl font-bold text-purple-400 mb-1">Demographics</div>
+                <p className="text-white/60 text-sm">Gender split analysis</p>
+              </div>
+              <div className="text-center">
+                <div className="text-2xl font-bold text-pink-400 mb-1">Behaviour</div>
+                <p className="text-white/60 text-sm">Visitor patterns</p>
+              </div>
+              <div className="text-center">
+                <div className="text-2xl font-bold text-cyan-400 mb-1">Dwell Time</div>
+                <p className="text-white/60 text-sm">Engagement metrics</p>
+              </div>
+            </div>
+          </AnimatedSection>
+        </div>
+      </section>
+
       {/* Testimonials Section */}
       <section data-testid="testimonials-section" className="section-padding bg-secondary/30">
         <div className="container-custom">
