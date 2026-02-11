@@ -47,72 +47,76 @@ const Logo = ({ size = 'default' }) => {
 
 const Footer = () => {
   return (
-    <footer data-testid="footer" className="bg-secondary/30 border-t border-border">
-      <div className="container-custom py-16">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-12">
-          <div className="md:col-span-2">
+    <footer data-testid="footer" className="bg-gray-100 border-t border-gray-200">
+      <div className="container-custom py-8">
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-8 items-start">
+          <div className="md:col-span-1">
             <Logo />
-            <p className="mt-4 text-muted-foreground max-w-sm text-sm leading-relaxed">
-              Transforming existing CCTV into real-time retail intelligence. Enterprise-grade Vision AI for physical businesses.
+            <p className="mt-3 text-muted-foreground text-xs leading-relaxed">
+              Vision AI for retail intelligence.
             </p>
-            <div className="mt-6 flex space-x-4">
+            <div className="mt-4 flex space-x-3">
               <a 
                 href="https://linkedin.com" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 data-testid="social-linkedin"
-                className="w-10 h-10 rounded-full bg-white border border-border flex items-center justify-center text-muted-foreground hover:text-primary hover:border-primary transition-colors"
+                className="w-8 h-8 rounded-full bg-white border border-gray-200 flex items-center justify-center text-muted-foreground hover:text-primary hover:border-primary transition-colors"
               >
-                <Linkedin size={18} />
+                <Linkedin size={14} />
               </a>
               <a 
                 href="https://twitter.com" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 data-testid="social-twitter"
-                className="w-10 h-10 rounded-full bg-white border border-border flex items-center justify-center text-muted-foreground hover:text-primary hover:border-primary transition-colors"
+                className="w-8 h-8 rounded-full bg-white border border-gray-200 flex items-center justify-center text-muted-foreground hover:text-primary hover:border-primary transition-colors"
               >
-                <Twitter size={18} />
+                <Twitter size={14} />
               </a>
               <a 
                 href="mailto:contact@proactai.com"
                 data-testid="social-email"
-                className="w-10 h-10 rounded-full bg-white border border-border flex items-center justify-center text-muted-foreground hover:text-primary hover:border-primary transition-colors"
+                className="w-8 h-8 rounded-full bg-white border border-gray-200 flex items-center justify-center text-muted-foreground hover:text-primary hover:border-primary transition-colors"
               >
-                <Mail size={18} />
+                <Mail size={14} />
               </a>
             </div>
           </div>
           
           <div>
-            <h4 className="text-sm font-bold text-foreground uppercase tracking-wider mb-4 font-heading">Platform</h4>
-            <ul className="space-y-3">
-              <li><Link to="/solutions" className="text-muted-foreground hover:text-primary text-sm transition-colors">Solutions</Link></li>
-              <li><Link to="/how-it-works" className="text-muted-foreground hover:text-primary text-sm transition-colors">How It Works</Link></li>
-              <li><Link to="/case-studies" className="text-muted-foreground hover:text-primary text-sm transition-colors">Case Studies</Link></li>
-              <li><Link to="/partners" className="text-muted-foreground hover:text-primary text-sm transition-colors">Partners</Link></li>
+            <h4 className="text-xs font-bold text-foreground uppercase tracking-wider mb-3 font-heading">Platform</h4>
+            <ul className="space-y-2">
+              <li><Link to="/solutions" className="text-muted-foreground hover:text-primary text-xs transition-colors">Solutions</Link></li>
+              <li><Link to="/how-it-works" className="text-muted-foreground hover:text-primary text-xs transition-colors">How It Works</Link></li>
+              <li><Link to="/case-studies" className="text-muted-foreground hover:text-primary text-xs transition-colors">Case Studies</Link></li>
+              <li><Link to="/partners" className="text-muted-foreground hover:text-primary text-xs transition-colors">Partners</Link></li>
             </ul>
           </div>
 
           <div>
-            <h4 className="text-sm font-bold text-foreground uppercase tracking-wider mb-4 font-heading">Contact</h4>
-            <ul className="space-y-3">
-              <li className="text-muted-foreground text-sm">contact@proactai.com</li>
-              <li className="text-muted-foreground text-sm">+91 98765 43210</li>
-              <li className="text-muted-foreground text-sm">Bangalore, India</li>
-              <li className="pt-2">
-                <Link to="/contact" className="text-sm font-semibold text-primary hover:underline">Request Pilot →</Link>
-              </li>
+            <h4 className="text-xs font-bold text-foreground uppercase tracking-wider mb-3 font-heading">Company</h4>
+            <ul className="space-y-2">
+              <li><Link to="/about" className="text-muted-foreground hover:text-primary text-xs transition-colors">About Us</Link></li>
+              <li><Link to="/contact" className="text-muted-foreground hover:text-primary text-xs transition-colors">Contact</Link></li>
+              <li><a href="#" className="text-muted-foreground hover:text-primary text-xs transition-colors">Privacy Policy</a></li>
+              <li><a href="#" className="text-muted-foreground hover:text-primary text-xs transition-colors">Terms</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 className="text-xs font-bold text-foreground uppercase tracking-wider mb-3 font-heading">Contact</h4>
+            <ul className="space-y-2">
+              <li className="text-muted-foreground text-xs">contact@proactai.com</li>
+              <li className="text-muted-foreground text-xs">+91 98765 43210</li>
+              <li className="text-muted-foreground text-xs">Bangalore, India</li>
             </ul>
           </div>
         </div>
         
-        <div className="mt-16 pt-8 border-t border-border flex flex-col md:flex-row justify-between items-center">
-          <p className="text-muted-foreground text-sm">© 2024 ProAct AI. All rights reserved.</p>
-          <div className="flex space-x-6 mt-4 md:mt-0">
-            <a href="#" className="text-muted-foreground hover:text-foreground text-sm transition-colors">Privacy Policy</a>
-            <a href="#" className="text-muted-foreground hover:text-foreground text-sm transition-colors">Terms of Service</a>
-          </div>
+        <div className="mt-6 pt-4 border-t border-gray-200 flex flex-col md:flex-row justify-between items-center">
+          <p className="text-muted-foreground text-xs">© 2024 ProAct AI. All rights reserved.</p>
+          <Link to="/contact" className="text-xs font-semibold text-primary hover:underline mt-2 md:mt-0">Request Demo →</Link>
         </div>
       </div>
     </footer>
