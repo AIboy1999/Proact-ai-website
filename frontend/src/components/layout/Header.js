@@ -7,42 +7,51 @@ const Logo = ({ size = 'default' }) => {
   const isLarge = size === 'large';
   
   return (
-    <div className={`flex items-center ${isLarge ? 'gap-4' : 'gap-3'} select-none`}>
-      {/* Gradient oval with play/P icon */}
+    <div className={`flex items-center ${isLarge ? 'gap-3' : 'gap-2'} select-none`}>
+      {/* Gradient oval with P/play icon */}
       <div 
-        className={`${isLarge ? 'w-14 h-14' : 'w-10 h-10'} rounded-full flex items-center justify-center shadow-lg`}
+        className={`${isLarge ? 'w-12 h-14' : 'w-9 h-11'} rounded-[50%] flex items-center justify-center`}
         style={{
-          background: 'linear-gradient(135deg, #00D4FF 0%, #7B68EE 50%, #FF1493 100%)'
+          background: 'linear-gradient(180deg, #00D4FF 0%, #7B68EE 50%, #FF1493 100%)'
         }}
       >
         <svg 
-          viewBox="0 0 24 24" 
+          viewBox="0 0 24 28" 
           fill="none"
-          className={`${isLarge ? 'w-7 h-7' : 'w-5 h-5'}`}
+          className={`${isLarge ? 'w-6 h-7' : 'w-5 h-6'}`}
         >
-          {/* Play button / P shape */}
+          {/* P shape with play button style */}
           <path 
-            d="M8 5v14l11-7L8 5z" 
-            fill="white"
+            d="M6 4v20M6 4h6c3.5 0 6 2.5 6 6s-2.5 6-6 6H6" 
             stroke="white"
-            strokeWidth="1"
+            strokeWidth="3.5"
+            strokeLinecap="round"
             strokeLinejoin="round"
+            fill="none"
           />
         </svg>
       </div>
       
       {/* Text with gradient */}
-      <span 
-        className={`${isLarge ? 'text-3xl' : 'text-2xl'} font-extrabold font-heading tracking-tight`}
-        style={{
-          background: 'linear-gradient(90deg, #00D4FF 0%, #7B68EE 40%, #FF1493 100%)',
-          WebkitBackgroundClip: 'text',
-          WebkitTextFillColor: 'transparent',
-          backgroundClip: 'text'
-        }}
-      >
-        proactai
-      </span>
+      <div className="flex items-baseline">
+        <span 
+          className={`${isLarge ? 'text-2xl' : 'text-xl'} font-bold font-heading tracking-tight`}
+          style={{
+            background: 'linear-gradient(90deg, #00D4FF 0%, #7B68EE 35%, #AA55DD 65%, #FF1493 100%)',
+            WebkitBackgroundClip: 'text',
+            WebkitTextFillColor: 'transparent',
+            backgroundClip: 'text'
+          }}
+        >
+          proacta
+        </span>
+        <span 
+          className={`${isLarge ? 'text-2xl' : 'text-xl'} font-bold font-heading tracking-tight`}
+          style={{ color: '#FF1493' }}
+        >
+          i
+        </span>
+      </div>
     </div>
   );
 };
