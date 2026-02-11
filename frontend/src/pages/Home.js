@@ -394,41 +394,6 @@ const Home = () => {
           </div>
         </div>
       </section>
-
-      {/* Final CTA */}
-      <section data-testid="cta-section" className="py-16">
-        <div className="container-custom">
-          <AnimatedSection>
-            <div className="bg-foreground rounded-3xl p-12 md:p-16 text-center text-white relative overflow-hidden">
-              <div className="absolute inset-0 bg-gradient-to-br from-primary/20 to-accent/10"></div>
-              <div className="relative z-10">
-                <h2 className="text-3xl md:text-5xl font-bold font-heading mb-6">
-                  Scale Vision AI in a Single Day.
-                </h2>
-                <p className="text-lg text-white/80 mb-10 max-w-2xl mx-auto">
-                  Leverage your existing infrastructure. Zero operational downtime. Start seeing the invisible metrics today.
-                </p>
-                <div className="flex flex-wrap justify-center gap-4">
-                  <Link 
-                    to="/contact" 
-                    data-testid="cta-primary"
-                    className="bg-white text-foreground px-8 py-4 rounded-full font-bold hover:bg-primary hover:text-white transition-all shadow-lg"
-                  >
-                    Request Demo
-                  </Link>
-                  <Link 
-                    to="/contact" 
-                    data-testid="cta-secondary"
-                    className="border-2 border-white/30 text-white px-8 py-4 rounded-full font-bold hover:bg-white/10 transition-all"
-                  >
-                    Contact Sales
-                  </Link>
-                </div>
-              </div>
-            </div>
-          </AnimatedSection>
-        </div>
-      </section>
     </div>
   );
 };
