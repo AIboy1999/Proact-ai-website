@@ -317,7 +317,7 @@ const Home = () => {
           </AnimatedSection>
           
           <AnimatedSection delay={0.2}>
-            <div className="relative">
+            <div className="relative max-w-5xl mx-auto">
               <div className="absolute -inset-4 bg-gradient-to-tr from-cyan-400/30 via-purple-500/20 to-pink-500/30 rounded-3xl blur-2xl opacity-50"></div>
               <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-white/10">
                 <img 
