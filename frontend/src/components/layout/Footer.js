@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Linkedin, Mail } from 'lucide-react';
+import { Linkedin, Mail, Phone } from 'lucide-react';
 
 const Logo = ({ size = 'default' }) => {
   const isLarge = size === 'large';
