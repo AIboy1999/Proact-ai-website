@@ -65,14 +65,16 @@ const Footer = () => {
 
           <div>
             <h4 className="text-xs font-bold text-foreground uppercase tracking-wider mb-3 font-heading">Contact</h4>
-            <ul className="space-y-2">
+            <ul className="space-y-3">
               <li>
-                <a href="mailto:sales@proactai.in" className="text-muted-foreground hover:text-primary text-xs transition-colors">
+                <a href="mailto:sales@proactai.in" className="inline-flex items-center gap-2 text-foreground hover:text-primary text-xs font-bold transition-colors">
+                  <Mail size={14} className="text-primary" />
                   sales@proactai.in
                 </a>
               </li>
               <li>
-                <a href="tel:+919871621133" className="text-muted-foreground hover:text-primary text-xs transition-colors">
+                <a href="tel:+919871621133" className="inline-flex items-center gap-2 text-foreground hover:text-primary text-xs font-bold transition-colors">
+                  <Phone size={14} className="text-primary" />
                   +91 9871621133
                 </a>
               </li>
@@ -81,9 +83,9 @@ const Footer = () => {
                   href="https://www.linkedin.com/company/proactai/" 
                   target="_blank" 
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-muted-foreground hover:text-primary text-xs transition-colors"
+                  className="inline-flex items-center gap-2 text-foreground hover:text-primary text-xs font-bold transition-colors"
                 >
-                  <Linkedin size={14} />
+                  <Linkedin size={14} className="text-primary" />
                   LinkedIn
                 </a>
               </li>
