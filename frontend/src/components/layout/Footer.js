@@ -75,9 +75,27 @@ const Footer = () => {
           <div>
             <h4 className="text-xs font-bold text-foreground uppercase tracking-wider mb-3 font-heading">Contact</h4>
             <ul className="space-y-2">
-              <li className="text-muted-foreground text-xs">contact@proactai.com</li>
-              <li className="text-muted-foreground text-xs">+91 98765 43210</li>
-              <li className="text-muted-foreground text-xs">Bangalore, India</li>
+              <li>
+                <a href="mailto:sales@proactai.in" className="text-muted-foreground hover:text-primary text-xs transition-colors">
+                  sales@proactai.in
+                </a>
+              </li>
+              <li>
+                <a href="tel:+919871621133" className="text-muted-foreground hover:text-primary text-xs transition-colors">
+                  +91 9871621133
+                </a>
+              </li>
+              <li>
+                <a 
+                  href="https://www.linkedin.com/company/proactai/" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 text-muted-foreground hover:text-primary text-xs transition-colors"
+                >
+                  <Linkedin size={14} />
+                  LinkedIn
+                </a>
+              </li>
             </ul>
           </div>
         </div>
