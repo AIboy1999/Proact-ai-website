@@ -25,7 +25,7 @@ const Footer = () => {
             </p>
             <div className="mt-4 flex space-x-3">
               <a 
-                href="https://linkedin.com" 
+                href="https://www.linkedin.com/company/proactai/" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 data-testid="social-linkedin"
@@ -34,16 +34,7 @@ const Footer = () => {
                 <Linkedin size={14} />
               </a>
               <a 
-                href="https://twitter.com" 
-                target="_blank" 
-                rel="noopener noreferrer"
-                data-testid="social-twitter"
-                className="w-8 h-8 rounded-full bg-white border border-gray-200 flex items-center justify-center text-muted-foreground hover:text-primary hover:border-primary transition-colors"
-              >
-                <Twitter size={14} />
-              </a>
-              <a 
-                href="mailto:contact@proactai.com"
+                href="mailto:sales@proactai.in"
                 data-testid="social-email"
                 className="w-8 h-8 rounded-full bg-white border border-gray-200 flex items-center justify-center text-muted-foreground hover:text-primary hover:border-primary transition-colors"
               >
