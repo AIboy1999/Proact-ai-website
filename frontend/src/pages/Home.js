@@ -185,6 +185,15 @@ const Home = () => {
         </div>
       </section>
 
+      {/* Shark Tank India Banner */}
+      <section data-testid="shark-tank-section" className="w-full">
+        <img 
+          src="https://customer-assets.emergentagent.com/job_better-site-13/artifacts/d95rp0nd_85ed0a6d-a430-4814-9627-7cabb8b7635c.png" 
+          alt="As Seen On Shark Tank India" 
+          className="w-full h-auto object-cover"
+        />
+      </section>
+
       {/* Animated Stats Section */}
       <section data-testid="stats-section" className="py-12 bg-secondary/50 border-y border-border">
         <div className="container-custom">
