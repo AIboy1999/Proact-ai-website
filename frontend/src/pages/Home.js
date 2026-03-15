@@ -171,7 +171,7 @@ const Home = () => {
                 <div className="relative aspect-video w-full rounded-2xl overflow-hidden shadow-2xl border border-border bg-foreground">
                   <iframe 
                     className="absolute inset-0 w-full h-full"
-                    src="https://www.youtube.com/embed/Xd_pKtmoxWU?autoplay=1&mute=1&loop=1&playlist=Xd_pKtmoxWU&rel=0" 
+                    src="https://www.youtube.com/embed/wmgEsYv08MU?autoplay=1&mute=1&loop=1&playlist=wmgEsYv08MU&rel=0" 
                     title="ProAct AI Product Demo"
                     frameBorder="0"
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
