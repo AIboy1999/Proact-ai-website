@@ -125,7 +125,7 @@ const Home = () => {
   return (
     <div className="overflow-hidden">
       {/* Hero Section */}
-      <section data-testid="hero-section" className="relative py-16 lg:py-24 overflow-hidden">
+      <section data-testid="hero-section" className="relative py-8 lg:py-12 overflow-hidden">
         <div className="absolute inset-0 grid-pattern opacity-50"></div>
         <div className="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-primary/5 to-transparent"></div>
         
