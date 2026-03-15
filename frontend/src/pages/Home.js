@@ -197,24 +197,6 @@ const Home = () => {
         </div>
       </section>
 
-      {/* As Seen On Shark Tank */}
-      <section data-testid="shark-tank-section" className="py-10 bg-white">
-        <div className="container-custom">
-          <AnimatedSection>
-            <div className="flex flex-col items-center justify-center">
-              <img 
-                src="https://customer-assets.emergentagent.com/job_better-site-13/artifacts/jkt9e2wo_images%20%281%29.jpeg" 
-                alt="Shark Tank India" 
-                className="h-20 md:h-24 w-auto object-contain mb-4"
-              />
-              <p className="text-lg md:text-xl font-bold text-foreground tracking-wide uppercase">
-                As Seen On Shark Tank
-              </p>
-            </div>
-          </AnimatedSection>
-        </div>
-      </section>
-
       {/* Problem Section */}
       <section data-testid="problem-section" className="section-padding bg-white">
         <div className="container-custom">
